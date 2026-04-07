@@ -23,25 +23,33 @@ Download the latest Android builds from the Releases section of this repository:
 
 ## App Preview
 
-Add screenshots here for public users to preview the app before downloading.
+### Dashboard
 
-Suggested preview images:
+![Dashboard](docs/preview/dashboard.jpeg)
 
-- Dashboard
-- Timetable
-- Attendance
-- Tasks
-- Habits
-- Profile
-- Settings
+### Timetable
 
-Example markdown after you upload screenshots:
+![Timetable](docs/preview/timetable.jpeg)
 
-```md
-![Dashboard](docs/dashboard.png)
-![Timetable](docs/timetable.png)
-![Attendance](docs/attendance.png)
-```
+### Attendance
+
+![Attendance Insight](docs/preview/attendance_insight.jpeg)
+
+### Tasks
+
+![Tasks](docs/preview/tasks.jpeg)
+
+### Habits
+
+![Habits](docs/preview/habit.jpeg)
+
+### Profile
+
+![Profile](docs/preview/profile.jpeg)
+
+### Settings
+
+![Settings](docs/preview/settings.jpeg)
 
 ## Timetable JSON Import Prompt
 
